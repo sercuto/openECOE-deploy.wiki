@@ -34,7 +34,8 @@ introducir el nombre identificativo que queramos poner a nuestra ECOE.
 
 * Finalmente una vez introducido el texto (único campo obligatorio) el botón '**Aceptar**' estará activo pudiendo confirmar el formulario.
 
-# TOPIC2
+# ÁREAS
+* Como hemos comentado anteriormente, el exámen ECOE está constituido por estaciones que forman un circuito, en cada estación el alumno enfrenta un escenario que evalúa la habilidad clínica en tres áreas de dominio: cognitivo, actitudinal y psicomotriz.
 ![Login](http://www.uv.es/scubero/images/openecoe/EdicionECOE.png)
 # TOPIC3
 ![Login](http://www.uv.es/scubero/images/openecoe/EdicionECOE.png)
