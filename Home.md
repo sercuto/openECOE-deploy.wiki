@@ -59,11 +59,11 @@ introducir el nombre identificativo que queramos poner a nuestra ECOE.
 ![Login](http://www.uv.es/scubero/images/openecoe/preguntas.png)
 ![Login](http://www.uv.es/scubero/images/openecoe/studentsTable.png)
 
-# Turnos
+# Planificador/Planner/Turnos
 * 
 ![Login](http://www.uv.es/scubero/images/openecoe/turno.png)
 ![Login](http://www.uv.es/scubero/images/openecoe/addturno.png)
-# Rondas/RUEDAS
+## Rondas/RUEDAS
 
 * Numero de grupos de estudiantes que pasarán por las estaciones de prueba. Un ejemplo:
 
@@ -74,8 +74,12 @@ introducir el nombre identificativo que queramos poner a nuestra ECOE.
 
 ![Login](http://www.uv.es/scubero/images/openecoe/planner_rondas.png)
 
-## Añadir Rondas a nuestra ECOE
+### Añadir Rondas a nuestra ECOE
 
 * Una vez sabemos cuantas rondas vamos a necesitar, pasaremos a crearlas:
 
 ![Login](http://www.uv.es/scubero/images/openecoe/addRonda.png)
+## Turnos
+![Login](http://www.uv.es/scubero/images/openecoe/turno.png)
+### Añadir Turnos
+![Login](http://www.uv.es/scubero/images/openecoe/addturno.png)
