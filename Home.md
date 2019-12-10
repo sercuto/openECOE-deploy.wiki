@@ -22,6 +22,10 @@ _El Examen **Clínico Objetivo Estructurado (ECOE)** es un tipo de evaluación d
 
 * En esta sección de la aplicación podremos crear diferentes exámenes ECOE e integrar sus elementos asociados.
 
+* La **ECOE** consiste en un circuito de N **estaciones** (boxes) o situaciones por las que los alumnos pasarán de forma consecutiva con un **tiempo** de N minutos (ej: 9 min por estación y/o 2 min de descanso entra estaciones). 
+* Desde el menú de administración podremos ir diseñando todos estos aspectos asociados a nuestra ECOE.
+
+
 ![Login](http://www.uv.es/scubero/images/openecoe/createECOE.png)
 # Crear nueva ECOE
 
@@ -36,6 +40,7 @@ introducir el nombre identificativo que queramos poner a nuestra ECOE.
 
 # ÁREAS
 * Como hemos comentado anteriormente, el exámen ECOE está constituido por estaciones que forman un circuito, en cada estación el alumno enfrenta un escenario que evalúa la habilidad clínica en tres áreas de dominio: **cognitivo, actitudinal y psicomotriz**.
+
 
 ![Login](http://www.uv.es/scubero/images/openecoe/EdicionECOE.png)
 # TOPIC3
