@@ -59,8 +59,10 @@ introducir el nombre identificativo que queramos poner a nuestra ECOE.
 ![Login](http://www.uv.es/scubero/images/openecoe/preguntas.png)
 ![Login](http://www.uv.es/scubero/images/openecoe/studentsTable.png)
 
-# TOPIC4
-![Login](http://www.uv.es/scubero/images/openecoe/EdicionECOE.png)
+# Turnos
+* 
+![Login](http://www.uv.es/scubero/images/openecoe/turno.png)
+![Login](http://www.uv.es/scubero/images/openecoe/addturno.png)
 # Rondas/RUEDAS
 
 * Numero de grupos de estudiantes que pasarán por las estaciones de prueba. Un ejemplo:
