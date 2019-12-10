@@ -4,8 +4,8 @@
 ![Página de Inicio](http://www.uv.es/scubero/images/openecoe/home.png)
 
 * Se nos abrirá la pagina de inicio mostrándonos dos enlaces: **Evaluation** y **Admin**
-1. Evaluation: esta sección nos mostrará los cuestionarios de evaluación ECOE.
-2. Admin: esta sección nos mostrará la sección de administración de la plataforma donde crear y administrar todos los aspectos que construirán nuestra ecoe (áreas, estaciones, cronómetros, planificador, alumnos y preguntas).
+1. **Evaluation**: esta sección nos mostrará los cuestionarios de evaluación ECOE.
+2. **Admin**: esta sección nos mostrará la sección de administración de la plataforma donde crear y administrar todos los aspectos que construirán nuestra ecoe (áreas, estaciones, cronómetros, planificador, alumnos y preguntas).
 # Login
 ![Login](http://www.uv.es/scubero/images/openecoe/login.png)
 
