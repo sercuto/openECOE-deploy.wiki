@@ -106,7 +106,7 @@ entre 10 y 15 minutos y cada estación representa un instrumento de evaluación 
 # Alumnos
 ![Alumnos](http://www.uv.es/scubero/images/openecoe/studentsTable.png)
 ## Añadir Alumnos
-![addstudents](http://www.uv.es/scubero/images/openecoe/addstudents.png)
+![addstudents](http://www.uv.es/scubero/images/openecoe/addStudents.png)
 # Preguntas
 ![questions](http://www.uv.es/scubero/images/openecoe/preguntas.png)
 
