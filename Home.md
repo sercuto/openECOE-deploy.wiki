@@ -56,10 +56,9 @@ introducir el nombre identificativo que queramos poner a nuestra ECOE.
 
 # Estaciones
 * En el ECOE existen **3 tipos de estaciones**: 
-1. a) estaciones con paciente simulado estandarizado, donde el alumno interactúa con el paciente como si estuviera en consultorio u hospital; 
-2. b) estaciones llamadas de «silla o banco», donde el estudiante interpreta estudios de laboratorio o gabinete y establece un diagnóstico y el posible tratamiento; 
-3. c) estaciones con simuladores o maniquíes, donde habitualmente se evalúan competencias
-instrumentales o procedimientos, estando presente un evaluador que valora el desempeno˜ del alumno 
+1. Con **paciente simulado estandarizado**: donde el alumno interactúa con el paciente como si estuviera en consultorio u hospital. 
+2. De **silla o banco**: donde el estudiante interpreta estudios de laboratorio o gabinete y establece un diagnóstico y el posible tratamiento. 
+3. Con **simuladores o maniquíes**: donde habitualmente se evalúan competencias instrumentales o procedimientos, estando presente un evaluador que valora el desempeño del alumno. 
 
 ## Añadir Estaciones
 ![Login](http://www.uv.es/scubero/images/openecoe/addEstacion.png)
