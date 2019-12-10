@@ -50,7 +50,6 @@ introducir el nombre identificativo que queramos poner a nuestra ECOE.
 
 # topic
 
-![Login](http://www.uv.es/scubero/images/openecoe/addFase.png)
 ![Login](http://www.uv.es/scubero/images/openecoe/addQuestion2.png)
 ![Login](http://www.uv.es/scubero/images/openecoe/addRonda.png)
 ![Login](http://www.uv.es/scubero/images/openecoe/areas.png)
@@ -71,6 +70,8 @@ introducir el nombre identificativo que queramos poner a nuestra ECOE.
 entre 10 y 15 minutos y cada estación representa un instrumento de evaluación independiente. 
 ## Fases
 ![chrone](http://www.uv.es/scubero/images/openecoe/cronometros.png)
+### Añadir Fases
+![Login](http://www.uv.es/scubero/images/openecoe/addFase.png)
 # Planificador/Planner
 * El planificador nos permitirá distribuir en número de rondas a nuestros estudiantes y asignarles un turno (número de rondas por turno)
 ![turn](http://www.uv.es/scubero/images/openecoe/turno.png)
