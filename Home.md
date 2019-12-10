@@ -49,12 +49,7 @@ introducir el nombre identificativo que queramos poner a nuestra ECOE.
 ![Login](http://www.uv.es/scubero/images/openecoe/addAreas.png)
 ![Login](http://www.uv.es/scubero/images/openecoe/addAreas2.png)
 
-# topic
 
-
-
-
-![Login](http://www.uv.es/scubero/images/openecoe/dashboard.png)
 
 # Estaciones
 * En el ECOE existen **3 tipos de estaciones**: 
@@ -109,3 +104,7 @@ entre 10 y 15 minutos y cada estación representa un instrumento de evaluación 
 ![block](http://www.uv.es/scubero/images/openecoe/addQuestion2.png)
 ![addblock](http://www.uv.es/scubero/images/openecoe/addQuestion.png)
 ## Añadir Preguntas al Bloque
+
+# Dashboard
+
+![Login](http://www.uv.es/scubero/images/openecoe/dashboard.png)
