@@ -82,6 +82,8 @@ entre 10 y 15 minutos y cada estación representa un instrumento de evaluación 
 * El planificador nos permitirá distribuir en número de rondas a nuestros estudiantes y asignarles un turno (número de rondas por turno)
 ![turn](http://www.uv.es/scubero/images/openecoe/turno.png)
 ![addturn](http://www.uv.es/scubero/images/openecoe/addturno.png)
+### Seleccionar estudiantes
+![addstudentstoplanner](http://www.uv.es/scubero/images/openecoe/Selectstudentstoplanner.png)
 ## Rondas/RUEDAS
 
 * Numero de grupos de estudiantes que pasarán por las estaciones de prueba. Un ejemplo:
