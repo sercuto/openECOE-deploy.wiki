@@ -46,19 +46,20 @@ introducir el nombre identificativo que queramos poner a nuestra ECOE.
 # TOPIC3
 ![Login](http://www.uv.es/scubero/images/openecoe/addAreas.png)
 ![Login](http://www.uv.es/scubero/images/openecoe/addAreas2.png)
-![Login](http://www.uv.es/scubero/images/openecoe/addEstacion.png)
 ![Login](http://www.uv.es/scubero/images/openecoe/addFase.png)
-![Login](http://www.uv.es/scubero/images/openecoe/addQuestion.png)
 ![Login](http://www.uv.es/scubero/images/openecoe/addQuestion2.png)
 ![Login](http://www.uv.es/scubero/images/openecoe/addRonda.png)
-![Login](http://www.uv.es/scubero/images/openecoe/addstudents.png)
 ![Login](http://www.uv.es/scubero/images/openecoe/areas.png)
-![Login](http://www.uv.es/scubero/images/openecoe/cronometros.png)
 ![Login](http://www.uv.es/scubero/images/openecoe/dasboard.png)
 
-![Login](http://www.uv.es/scubero/images/openecoe/preguntas.png)
-![Login](http://www.uv.es/scubero/images/openecoe/studentsTable.png)
 
+
+# Estaciones
+## Añadir Estaciones
+![Login](http://www.uv.es/scubero/images/openecoe/addEstacion.png)
+# Cronómetros
+## Fases
+![Login](http://www.uv.es/scubero/images/openecoe/cronometros.png)
 # Planificador/Planner
 * El planificador nos permitirá distribuir en número de rondas a nuestros estudiantes y asignarles un turno (número de rondas por turno)
 ![Login](http://www.uv.es/scubero/images/openecoe/turno.png)
@@ -84,3 +85,12 @@ introducir el nombre identificativo que queramos poner a nuestra ECOE.
 ### Añadir Turnos
 * Las rondas que hemos creado previamente las podermos distribuir por turnos decidiendo cuantas rondas realizaremos por turno. Siguendo con el ejemplo anterior podemos realizar la prueba en un dia, diseñando 2 turnos (uno de mañana y otro de tarde), quedando 5 rondas por la mañana y 5 por la tarde. La ronda implica diferencias en los tiempos de espera antes de realizar el examen. 
 ![Login](http://www.uv.es/scubero/images/openecoe/addturno.png)
+# Alumnos
+![Login](http://www.uv.es/scubero/images/openecoe/studentsTable.png)
+## Añadir Alumnos
+![Login](http://www.uv.es/scubero/images/openecoe/addstudents.png)
+# Preguntas
+![Login](http://www.uv.es/scubero/images/openecoe/preguntas.png)
+
+## Añadir Preguntas
+![Login](http://www.uv.es/scubero/images/openecoe/addQuestion.png)
