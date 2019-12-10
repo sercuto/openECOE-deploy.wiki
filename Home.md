@@ -36,7 +36,9 @@ introducir el nombre identificativo que queramos poner a nuestra ECOE.
 
 ![Login](http://www.uv.es/scubero/images/openecoe/createECOE2.png)
 
-* Finalmente una vez introducido el texto (único campo obligatorio) el botón '**Aceptar**' estará activo pudiendo confirmar el formulario.
+* Finalmente una vez introducido el texto (único campo obligatorio) el botón '**Aceptar**' estará activo pudiendo confirmar el formulario y mostrándose una página similar a esta:
+
+![Login](http://www.uv.es/scubero/images/openecoe/EdicionECOE.png)
 
 # ÁREAS
 * Como hemos comentado anteriormente, el exámen ECOE está constituido por estaciones que forman un circuito, en cada estación el alumno enfrenta un escenario que evalúa la habilidad clínica en tres áreas de dominio: **cognitivo, actitudinal y psicomotriz**.
@@ -50,7 +52,7 @@ introducir el nombre identificativo que queramos poner a nuestra ECOE.
 7. Prevención y promoción de la salud
 8. Relaciones interprofesionales y aspectos éticos y legales.
 
-![Login](http://www.uv.es/scubero/images/openecoe/EdicionECOE.png)
+
 
 ![Login](http://www.uv.es/scubero/images/openecoe/areas.png)
 ## Añadir  Areas
