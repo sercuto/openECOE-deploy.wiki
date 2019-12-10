@@ -43,6 +43,7 @@ introducir el nombre identificativo que queramos poner a nuestra ECOE.
 
 ![Login](http://www.uv.es/scubero/images/openecoe/EdicionECOE.png)
 
+![Login](http://www.uv.es/scubero/images/openecoe/areas.png)
 ## Añadir  Areas
 
 ![Login](http://www.uv.es/scubero/images/openecoe/addAreas.png)
@@ -51,8 +52,8 @@ introducir el nombre identificativo que queramos poner a nuestra ECOE.
 # topic
 
 
-![Login](http://www.uv.es/scubero/images/openecoe/addRonda.png)
-![Login](http://www.uv.es/scubero/images/openecoe/areas.png)
+
+
 ![Login](http://www.uv.es/scubero/images/openecoe/dashboard.png)
 
 # Estaciones
