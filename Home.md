@@ -55,7 +55,7 @@ introducir el nombre identificativo que queramos poner a nuestra ECOE.
 ![Login](http://www.uv.es/scubero/images/openecoe/areas.png)
 ![Login](http://www.uv.es/scubero/images/openecoe/cronometros.png)
 ![Login](http://www.uv.es/scubero/images/openecoe/dasboard.png)
-![Login](http://www.uv.es/scubero/images/openecoe/planner_rondas.png)
+
 ![Login](http://www.uv.es/scubero/images/openecoe/preguntas.png)
 ![Login](http://www.uv.es/scubero/images/openecoe/studentsTable.png)
 
@@ -63,13 +63,17 @@ introducir el nombre identificativo que queramos poner a nuestra ECOE.
 ![Login](http://www.uv.es/scubero/images/openecoe/EdicionECOE.png)
 # Rondas/RUEDAS
 
-* RONDAS/RUEDAS
-
 * Numero de grupos de estudiantes que pasarán por las estaciones de prueba. Un ejemplo:
 
   * Si el centro quiere pasar el ECOE a un número de 100 alumnos y dispone de 10 estaciones, 
   podemos examinar a 10 alumnos por ronda, se necesitan realizar 10 rondas para poder evaluar 
   a los 100 alumnos, por lo que se necesitan programar 10 rondas. En la plataforma debemos 
   crear 10 rondas.
+
+![Login](http://www.uv.es/scubero/images/openecoe/planner_rondas.png)
+
+## Añadir Rondas a nuestra ECOE
+
+* Una vez sabemos cuantas rondas vamos a necesitar, pasaremos a crearlas:
 
 ![Login](http://www.uv.es/scubero/images/openecoe/addRonda.png)
