@@ -41,19 +41,20 @@ introducir el nombre identificativo que queramos poner a nuestra ECOE.
 # ÁREAS
 * Como hemos comentado anteriormente, el exámen ECOE está constituido por estaciones que forman un circuito, en cada estación el alumno enfrenta un escenario que evalúa la habilidad clínica en tres áreas de dominio: **cognitivo, actitudinal y psicomotriz**.
 
-
 ![Login](http://www.uv.es/scubero/images/openecoe/EdicionECOE.png)
+
 ## Añadir  Areas
+
 ![Login](http://www.uv.es/scubero/images/openecoe/addAreas.png)
 ![Login](http://www.uv.es/scubero/images/openecoe/addAreas2.png)
+
 # topic
+
 ![Login](http://www.uv.es/scubero/images/openecoe/addFase.png)
 ![Login](http://www.uv.es/scubero/images/openecoe/addQuestion2.png)
 ![Login](http://www.uv.es/scubero/images/openecoe/addRonda.png)
 ![Login](http://www.uv.es/scubero/images/openecoe/areas.png)
 ![Login](http://www.uv.es/scubero/images/openecoe/dashboard.png)
-
-
 
 # Estaciones
 * En el ECOE existen **3 tipos de estaciones**: 
