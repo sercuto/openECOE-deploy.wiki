@@ -43,9 +43,10 @@ introducir el nombre identificativo que queramos poner a nuestra ECOE.
 
 
 ![Login](http://www.uv.es/scubero/images/openecoe/EdicionECOE.png)
-# TOPIC3
+## Añadir  Areas
 ![Login](http://www.uv.es/scubero/images/openecoe/addAreas.png)
 ![Login](http://www.uv.es/scubero/images/openecoe/addAreas2.png)
+# topic
 ![Login](http://www.uv.es/scubero/images/openecoe/addFase.png)
 ![Login](http://www.uv.es/scubero/images/openecoe/addQuestion2.png)
 ![Login](http://www.uv.es/scubero/images/openecoe/addRonda.png)
