@@ -50,7 +50,7 @@ introducir el nombre identificativo que queramos poner a nuestra ECOE.
 ![Login](http://www.uv.es/scubero/images/openecoe/addQuestion2.png)
 ![Login](http://www.uv.es/scubero/images/openecoe/addRonda.png)
 ![Login](http://www.uv.es/scubero/images/openecoe/areas.png)
-![Login](http://www.uv.es/scubero/images/openecoe/dasboard.png)
+![Login](http://www.uv.es/scubero/images/openecoe/dashboard.png)
 
 
 
@@ -59,6 +59,8 @@ introducir el nombre identificativo que queramos poner a nuestra ECOE.
 1. Con **paciente simulado estandarizado**: donde el alumno interactúa con el paciente como si estuviera en consultorio u hospital. 
 2. De **silla o banco**: donde el estudiante interpreta estudios de laboratorio o gabinete y establece un diagnóstico y el posible tratamiento. 
 3. Con **simuladores o maniquíes**: donde habitualmente se evalúan competencias instrumentales o procedimientos, estando presente un evaluador que valora el desempeño del alumno. 
+
+![Login](http://www.uv.es/scubero/images/openecoe/estaciones.png)
 
 ## Añadir Estaciones
 ![Login](http://www.uv.es/scubero/images/openecoe/addEstacion.png)
