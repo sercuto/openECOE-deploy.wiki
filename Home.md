@@ -2,7 +2,7 @@
 
 _El Examen **Clínico Objetivo Estructurado (ECOE)** es un tipo de evaluación de las habilidades y competencias clínicas en la Licenciatura de Medicina. Pueden incluir diferentes elementos para valorar el desempeño de los médicos en formación._
 
-**OpenECOE ** es un sistema web que permite la implentación de dicho examen y su posterior corrección automatizada. Este sistema está basado en Web y dispone de una API para su la integración con otros sistemas.
+**OpenECOE** es un sistema web que permite la implentación de dicho examen y su posterior corrección automatizada. Este sistema está basado en Web y dispone de una API para su la integración con otros sistemas.
 * El acceso la haremos mediante la url: [openecoe.umh.es](http://openecoe.umh.es)
 
 ![Página de Inicio](http://www.uv.es/scubero/images/openecoe/home.png)
