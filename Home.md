@@ -59,8 +59,8 @@ introducir el nombre identificativo que queramos poner a nuestra ECOE.
 ![Login](http://www.uv.es/scubero/images/openecoe/preguntas.png)
 ![Login](http://www.uv.es/scubero/images/openecoe/studentsTable.png)
 
-# Planificador/Planner/Turnos
-* 
+# Planificador/Planner
+* El planificador nos permitirá distribuir en número de rondas a nuestros estudiantes y asignarles un turno (número de rondas por turno)
 ![Login](http://www.uv.es/scubero/images/openecoe/turno.png)
 ![Login](http://www.uv.es/scubero/images/openecoe/addturno.png)
 ## Rondas/RUEDAS
@@ -82,4 +82,5 @@ introducir el nombre identificativo que queramos poner a nuestra ECOE.
 ## Turnos
 ![Login](http://www.uv.es/scubero/images/openecoe/turno.png)
 ### Añadir Turnos
+* Las rondas que hemos creado previamente las podermos distribuir por turnos decidiendo cuantas rondas realizaremos por turno. Siguendo con el ejemplo anterior podemos realizar la prueba en un dia, diseñando 2 turnos (uno de mañana y otro de tarde), quedando 5 rondas por la mañana y 5 por la tarde. La ronda implica diferencias en los tiempos de espera antes de realizar el examen. 
 ![Login](http://www.uv.es/scubero/images/openecoe/addturno.png)
