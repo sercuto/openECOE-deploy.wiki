@@ -40,6 +40,15 @@ introducir el nombre identificativo que queramos poner a nuestra ECOE.
 
 # ÁREAS
 * Como hemos comentado anteriormente, el exámen ECOE está constituido por estaciones que forman un circuito, en cada estación el alumno enfrenta un escenario que evalúa la habilidad clínica en tres áreas de dominio: **cognitivo, actitudinal y psicomotriz**.
+* La prueba ECOE evalua 8 competencias clínicas: 
+1. Anamnesis
+2. Exploración física
+3. Comunicación
+4. Habilidades técnicas
+5. Juicio clínico
+6. Manejo diagnóstico y tratamiento
+7. Prevención y promoción de la salud
+8. Relaciones interprofesionales y aspectos éticos y legales.
 
 ![Login](http://www.uv.es/scubero/images/openecoe/EdicionECOE.png)
 
