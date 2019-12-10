@@ -23,7 +23,7 @@ _El Examen **Clínico Objetivo Estructurado (ECOE)** es un tipo de evaluación d
 * En esta sección de la aplicación podremos crear diferentes exámenes ECOE e integrar ellos sus elementos asociados.
 
 ![Login](http://www.uv.es/scubero/images/openecoe/createECOE.png)
-# TOPIC1
+# Crear nueva ECOE
 ![Login](http://www.uv.es/scubero/images/openecoe/createECOE2.png)
 # TOPIC2
 # TOPIC3
