@@ -106,5 +106,5 @@ entre 10 y 15 minutos y cada estación representa un instrumento de evaluación 
 
 ## Añadir Bloque
 ![block](http://www.uv.es/scubero/images/openecoe/addQuestion2.png)
+![addblock](http://www.uv.es/scubero/images/openecoe/addQuestion.png)
 ## Añadir Preguntas al Bloque
-![addquestions](http://www.uv.es/scubero/images/openecoe/addQuestion.png)
