@@ -15,7 +15,7 @@ _El Examen **Clínico Objetivo Estructurado (ECOE)** es un tipo de evaluación d
 
 ![Login](http://www.uv.es/scubero/images/openecoe/login.png)
 
-* **Credenciales**: Si has instalado el sistema por defecto mediante ansible el usuario será: 'admin@openecoe.umh.es' con el password: 1234567890.
+* **Credenciales**: Si has instalado el sistema por defecto mediante ansible el usuario será: 'admin@openecoe.umh.es' con el password: '1234567890'.
 
 ![Admin](http://www.uv.es/scubero/images/openecoe/login.png)
 ![Login](http://www.uv.es/scubero/images/openecoe/createECOE.png)
