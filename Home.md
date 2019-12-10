@@ -60,19 +60,19 @@ introducir el nombre identificativo que queramos poner a nuestra ECOE.
 2. De **silla o banco**: donde el estudiante interpreta estudios de laboratorio o gabinete y establece un diagnóstico y el posible tratamiento. 
 3. Con **simuladores o maniquíes**: donde habitualmente se evalúan competencias instrumentales o procedimientos, estando presente un evaluador que valora el desempeño del alumno. 
 
-![Login](http://www.uv.es/scubero/images/openecoe/estaciones.png)
+![station](http://www.uv.es/scubero/images/openecoe/estaciones.png)
 
 ## Añadir Estaciones
-![Login](http://www.uv.es/scubero/images/openecoe/addEstacion.png)
+![addstation](http://www.uv.es/scubero/images/openecoe/addEstacion.png)
 # Cronómetros
 * El tiempo para cada una de las estaciones suele ser de
 entre 10 y 15 minutos y cada estación representa un instrumento de evaluación independiente. 
 ## Fases
-![Login](http://www.uv.es/scubero/images/openecoe/cronometros.png)
+![chrone](http://www.uv.es/scubero/images/openecoe/cronometros.png)
 # Planificador/Planner
 * El planificador nos permitirá distribuir en número de rondas a nuestros estudiantes y asignarles un turno (número de rondas por turno)
-![Login](http://www.uv.es/scubero/images/openecoe/turno.png)
-![Login](http://www.uv.es/scubero/images/openecoe/addturno.png)
+![turn](http://www.uv.es/scubero/images/openecoe/turno.png)
+![addturn](http://www.uv.es/scubero/images/openecoe/addturno.png)
 ## Rondas/RUEDAS
 
 * Numero de grupos de estudiantes que pasarán por las estaciones de prueba. Un ejemplo:
@@ -82,24 +82,24 @@ entre 10 y 15 minutos y cada estación representa un instrumento de evaluación 
   a los 100 alumnos, por lo que se necesitan programar 10 rondas. En la plataforma debemos 
   crear 10 rondas.
 
-![Login](http://www.uv.es/scubero/images/openecoe/planner_rondas.png)
+![planner](http://www.uv.es/scubero/images/openecoe/planner_rondas.png)
 
 ### Añadir Rondas a nuestra ECOE
 
 * Una vez sabemos cuantas rondas vamos a necesitar, pasaremos a crearlas:
 
-![Login](http://www.uv.es/scubero/images/openecoe/addRonda.png)
+![addronda](http://www.uv.es/scubero/images/openecoe/addRonda.png)
 ## Turnos
-![Login](http://www.uv.es/scubero/images/openecoe/turno.png)
+![turn](http://www.uv.es/scubero/images/openecoe/turno.png)
 ### Añadir Turnos
 * Las rondas que hemos creado previamente las podermos distribuir por turnos decidiendo cuantas rondas realizaremos por turno. Siguendo con el ejemplo anterior podemos realizar la prueba en un dia, diseñando 2 turnos (uno de mañana y otro de tarde), quedando 5 rondas por la mañana y 5 por la tarde. La ronda implica diferencias en los tiempos de espera antes de realizar el examen. 
 ![Login](http://www.uv.es/scubero/images/openecoe/addturno.png)
 # Alumnos
-![Login](http://www.uv.es/scubero/images/openecoe/studentsTable.png)
+![Alumnos](http://www.uv.es/scubero/images/openecoe/studentsTable.png)
 ## Añadir Alumnos
-![Login](http://www.uv.es/scubero/images/openecoe/addstudents.png)
+![addstudents](http://www.uv.es/scubero/images/openecoe/addstudents.png)
 # Preguntas
-![Login](http://www.uv.es/scubero/images/openecoe/preguntas.png)
+![questions](http://www.uv.es/scubero/images/openecoe/preguntas.png)
 
 ## Añadir Preguntas
-![Login](http://www.uv.es/scubero/images/openecoe/addQuestion.png)
+![addquestions](http://www.uv.es/scubero/images/openecoe/addQuestion.png)
