@@ -105,7 +105,7 @@ entre 10 y 15 minutos y cada estación representa un instrumento de evaluación 
 ### Añadir Turnos
 * Las rondas que hemos creado previamente las podermos distribuir por turnos decidiendo cuantas rondas realizaremos por turno. Siguendo con el ejemplo anterior podemos realizar la prueba en un dia, diseñando 2 turnos (uno de mañana y otro de tarde), quedando 5 rondas por la mañana y 5 por la tarde. La ronda implica diferencias en los tiempos de espera antes de realizar el examen. 
 ![Login](http://www.uv.es/scubero/images/openecoe/addturno.png)
-# Alumnos
+# Gestión de alumnos
 ![Alumnos](http://www.uv.es/scubero/images/openecoe/studentsTable.png)
 ## Añadir Alumnos
 ![addstudents](http://www.uv.es/scubero/images/openecoe/addStudents.png)
