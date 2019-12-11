@@ -57,6 +57,7 @@ introducir el nombre identificativo que queramos poner a nuestra ECOE.
 ## Añadir Áreas
 
 ![Login](http://www.uv.es/scubero/images/openecoe/addAreas.png)
+* Como vemos en la imagen podemos añadir tantas áreas como deseemos y sólo es necesario añadir el nombre del área y asignar un código de identificación.
 
 # Estaciones
 * En el ECOE existen **3 tipos de estaciones**: 
