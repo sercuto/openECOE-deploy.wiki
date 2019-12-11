@@ -109,7 +109,7 @@ entre 10 y 15 minutos y cada estación representa un instrumento de evaluación 
 # Preguntas
 ![questions](http://www.uv.es/scubero/images/openecoe/preguntas.png)
 ## Importar Preguntas
-Botón Import: mediante este botón podremos realizar importaciones masivas (bulk imports)mediante ficheros CSV, puedes descargar un ejemplo desde esta [URL](https://www.uv.es/scubero/json/questions.json).
+Botón **Import**: mediante este botón podremos realizar importaciones masivas (bulk imports) mediante ficheros CSV, puedes descargar un ejemplo desde esta [URL](https://www.uv.es/scubero/json/questions.json).
 ## Añadir Bloque
 ![block](http://www.uv.es/scubero/images/openecoe/addQuestion2.png)
 ![addblock](http://www.uv.es/scubero/images/openecoe/addQuestion.png)
