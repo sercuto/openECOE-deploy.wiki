@@ -106,6 +106,8 @@ entre 10 y 15 minutos y cada estación representa un instrumento de evaluación 
 ![Alumnos](http://www.uv.es/scubero/images/openecoe/studentsTable.png)
 ## Añadir Alumnos
 ![addstudents](http://www.uv.es/scubero/images/openecoe/addStudents.png)
+## Importar Alumnos
+* Botón **Import**: mediante este botón podremos realizar importaciones masivas (bulk imports)mediante ficheros CSV, puedes descargar un ejemplo desde esta [URL](https://www.uv.es/scubero/json/studentTest.json).
 # Preguntas
 ![questions](http://www.uv.es/scubero/images/openecoe/preguntas.png)
 ## Importar Preguntas
