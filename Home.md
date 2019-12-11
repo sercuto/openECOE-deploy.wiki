@@ -120,6 +120,9 @@ Botón **Import**: mediante este botón podremos realizar importaciones masivas 
 ### Tipos de Preguntas.
 ![typequestions](http://www.uv.es/scubero/images/openecoe/tipospregunta.png)
 
+* Respuesta única: Este tipo de pregunta permite elegir una y sólo una respuesta, al proporcionar botones de elección al lado de las respuestas. 
+* Respuesta múltiple: Este tipo de pregunta permite seleccionar una o más respuestas por medio de casillas de verificación. 
+* Rango de valores: Este tipo de pregunta permite seleccionar entre un rango de valores predefinidos.
 # Dashboard
 
 ![Login](http://www.uv.es/scubero/images/openecoe/dashboard.png)
